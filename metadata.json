@@ -1,0 +1,6 @@
+{
+  "name": "灵感与读书笔记随笔摘录",
+  "description": "一个功能强大的随笔、读书笔记、好词好句摘抄、日记及灵感记录工具，支持三级标签分类和文本间的深层链接关系。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
